@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.5.0](https://github.com/RevenueCat/esconfig/compare/esconfig-v0.4.1...esconfig-v0.5.0) (2026-12-04)
+
+
+### ⚠ BREAKING CHANGES
+
+* enable more rules from pre-oxlint migration
+
+### Features
+
+* enable more rules from pre-oxlint migration ([d28aa84](https://github.com/RevenueCat/esconfig/commit/d28aa8414fa1210b4304d4969a974ccc8904294a))
+* **oxlint:** support tsrs ([#297](https://github.com/RevenueCat/esconfig/issues/297)) ([003a1fe](https://github.com/RevenueCat/esconfig/commit/003a1fea7c0a5f9d139bec636ff83865fdf3e96c))
+
 ## [0.4.1](https://github.com/RevenueCat/esconfig/compare/esconfig-v0.4.0...esconfig-v0.4.1) (2026-11-05)
 
 
